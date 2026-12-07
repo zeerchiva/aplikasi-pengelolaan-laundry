@@ -2,7 +2,7 @@
 
 ## Diagram Alur Program
 
-'''mermaid
+```mermaid
 flowchart TD
     A([Mulai]) --> B[/Input jumlah transaksi/]
     B --> C[i = 1]
@@ -42,7 +42,7 @@ flowchart TD
     AC --> AD[i = i + 1]
     AD --> D
     
-'''
+```
 
 ## Penjelasan Flowchart
 
